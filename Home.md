@@ -1,7 +1,7 @@
 DC/OS table for testing
 
-| Command           | Explanation |
-|:--------|:------------|
+| Command | Explanation |
+|:---|:---|
 | dcos              | Manage DC/OS environment variables. |
 | dcos auth   	    | Manage DC/OS identity and access. |
 | docs cluster      |	Manage connections to DC/OS clusters. |
